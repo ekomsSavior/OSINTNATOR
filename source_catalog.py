@@ -50,6 +50,7 @@ SITE_DOMAIN = {
 }
 
 SITE_URL = {
+    "Username Search": "https://usersearch.com/",
     "LinkedIn Name Search": "https://www.linkedin.com/search/results/people/",
     "US Assessor & Tax Directory": "https://publicrecords.netronline.com/",
     "Obituary Web Search": "https://www.legacy.com/obituaries/",
