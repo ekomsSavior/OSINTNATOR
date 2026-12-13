@@ -1,6 +1,7 @@
 """Manual research paths. These are navigation aids, not discovered records."""
 
 GUIDES = {
+    "Username Search": ("https://usersearch.com/", "Open UserSearch", "Research usernames, email addresses and phone numbers with premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid. Review any results on the source; no record has been confirmed."),
     "PACER (federal index)": ("https://pacer.uscourts.gov/find-case", "Search federal court records", "Register or sign in to PACER, then use the Case Locator with a party name or case number. Access may incur fees."),
     "BOP Inmate Locator": ("https://www.bop.gov/inmateloc/", "Open the federal inmate locator", "Choose Find by Name or Find by Number. This covers federal custody; use the state corrections directory for state records."),
     "State Prison Inmate Locators": ("https://www.usa.gov/prisoner-records", "Find the correct prison records source", "Choose federal or state records, then follow the relevant corrections agency's lookup instructions."),
